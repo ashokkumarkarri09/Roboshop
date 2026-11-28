@@ -5,7 +5,7 @@ INSTANCE_TYPE="t3.micro"
 KEY_NAME="key"
 SECURITY_GROUP_ID="sg-0930da00e930b7b0c"
 
-for NAME in "${INSTANCES[@]}"; 
+for NAME in "${@}"; 
 do
     echo "Launching EC2 instance..."
 
