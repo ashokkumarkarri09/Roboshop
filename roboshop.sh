@@ -3,7 +3,7 @@
 AMI_ID="ami-07300d93018670078"  # Replace with a valid AMI ID for your region
 INSTANCE_TYPE="t3.micro"
 KEY_NAME="key"
-SECURITY_GROUP_ID="sg-0930da00e930b7b0c"
+SECURITY_GROUP_ID="sg-0436464c67d679d9f"
 
 for NAME in "${@}"; 
 do
