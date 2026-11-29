@@ -36,7 +36,7 @@ VALIDATE $? "Enabling mongodb"
 systemctl start mongod &>>$LOGS_FILE
 VALIDATE $? "Starting mongodb"
 
-sed -i '/s/127.0.0.1/0.0.0.0/g' /etc/mongod.conf &>>$LOGS_FILE
+sed -i 's/127.0.0.1/0.0.0.0/g' /etc/mongod.conf &>>$LOGS_FILE
 VALIDATE $? "opened traffic on 0.0.0.0"
 
 systemctl restart mongod &>>$LOGS_FILE
